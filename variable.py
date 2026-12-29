@@ -1,5 +1,9 @@
 #variable = a container for storing data values(string, integer, float, boolean, etc.)
 # a variable is created the moment you first assign a value to it.
+ 
+#  Important points about variables in Python:  # 
+# F string = we use f-string to format strings in python. It is a way to embed expressions inside string literals, using curly braces {}. The expressions are evaluated at runtime and then formatted using the specified format string.
+
 
 # string 
 
