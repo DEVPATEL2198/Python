@@ -7,6 +7,3 @@
 #print("to world") 
 
 #print("10","04","2024",sep="-")
-
-
-
